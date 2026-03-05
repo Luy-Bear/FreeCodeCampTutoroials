@@ -1,0 +1,12 @@
+.inline{
+    display:block
+}
+
+fieldset{
+    margin: 0.5rem auto auto 0.5rem;
+}
+
+#name,
+#email{
+    width:max-content
+}

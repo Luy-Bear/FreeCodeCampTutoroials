@@ -1,0 +1,51 @@
+ <!DOCTYPE html>
+ <head>
+    <link rel="stylesheet" href="styles.css">
+ </head>
+ <body>
+    <h1 id="title">Survery Form</h1>
+    <p id="description">This form is to collect user information in the form of a survery</p>
+ 
+    <form id="survey-form">
+        <fieldset> <!--Personal Information-->
+            <label id="name-label" class="inline">Enter your first name <input id="name" name="first-name" type="text" placeholder="Enter your name here" required/></label>
+            <label id="email-label" class="inline">Enter a contact email <input id="email" name="email" type="email" placeholder="example@place.something" required/></label>
+            <label id="number-label" class="inline">Enter your age <input id="number" name="age" type="number" required min="18" max="120" placeholder="18"/></label>
+        </fieldset>
+
+        <fieldset> <!--Reasons for entering data-->
+            <label>Please choose why you are filling out this form: 
+                <select id="dropdown">
+                    <option value="default">(Select one of the following)</option>
+                    <option value="debugging">Debugging</option>
+                    <option value="testing">Testing</option>
+                    <option value="bordem">Bordem</option>
+                    <option value="other">Other</option>
+                </select>
+            </label>
+        </fieldset>
+
+        <fieldset> <!--Level of cooperation-->
+            <legend>Please enter how willing your co-operation was</legend> 
+                <label class="inline"><input id="Voluntered" type="radio" name="account-type" value="Voluntered">Voluntered</label>
+                <label class="inline"><input id="Neutral" type="radio" name="account-type" value="Neutral">Neutral</label>
+                <label class="inline"><input id="Pity" type="radio" name="account-type" value="Pity">Pity</label>
+                <label class="inline"><input id="Threatened" type="radio" name="account-type" value="Threatened">Threatened</label>
+        </fieldset>
+
+        <fieldset> <!--Things youd improve-->
+            <legend>What would you suggest on improving?</legend>
+            <label class="inline"><input type="checkbox" value="UI"> UI </label>
+            <label class="inline"><input type="checkbox" value="Contents"> Contents</label>
+            <label class="inline"><input type="checkbox" value="Humour"> Humour</label>
+            <label class="inline"><input type="checkbox" value="Nothing"> Nothing</label>
+        </fieldset>
+
+        <fieldset> <!--Additional Comments-->
+            <legend>Do you have any additional comments? (leave blank if not)</legend>
+            <textarea></textarea>
+        </fieldset>
+
+      <input type="submit" value="Submit Form" id="submit"/>
+    </form>
+</body>
